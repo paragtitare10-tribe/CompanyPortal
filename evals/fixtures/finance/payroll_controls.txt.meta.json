@@ -1,0 +1,9 @@
+{
+  "title": "Payroll Controls",
+  "department": "Finance",
+  "sensitivity": "restricted",
+  "allowed_roles": [
+    "finance"
+  ],
+  "last_updated": "2026-12-10"
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Engineering Incident Response",
+  "department": "Engineering",
+  "sensitivity": "confidential",
+  "allowed_roles": [
+    "employee",
+    "executive"
+  ],
+  "last_updated": "2026-12-10"
+}

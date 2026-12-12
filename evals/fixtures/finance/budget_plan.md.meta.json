@@ -1,0 +1,10 @@
+{
+  "title": "FY2027 Budget Plan",
+  "department": "Finance",
+  "sensitivity": "confidential",
+  "allowed_roles": [
+    "finance",
+    "executive"
+  ],
+  "last_updated": "2026-12-10"
+}

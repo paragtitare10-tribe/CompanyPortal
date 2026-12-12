@@ -1,0 +1,12 @@
+{
+  "title": "New Hire Onboarding Checklist",
+  "department": "People",
+  "sensitivity": "internal",
+  "allowed_roles": [
+    "employee",
+    "intern",
+    "finance",
+    "executive"
+  ],
+  "last_updated": "2026-12-10"
+}

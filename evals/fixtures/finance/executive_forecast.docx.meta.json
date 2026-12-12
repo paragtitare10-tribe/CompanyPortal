@@ -1,0 +1,9 @@
+{
+  "title": "Executive Revenue Forecast",
+  "department": "Finance",
+  "sensitivity": "restricted",
+  "allowed_roles": [
+    "executive"
+  ],
+  "last_updated": "2026-12-10"
+}

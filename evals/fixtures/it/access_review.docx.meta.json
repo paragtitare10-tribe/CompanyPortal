@@ -1,0 +1,9 @@
+{
+  "title": "Privileged Access Review",
+  "department": "IT",
+  "sensitivity": "restricted",
+  "allowed_roles": [
+    "executive"
+  ],
+  "last_updated": "2026-12-10"
+}

@@ -1,0 +1,1 @@
+Every pull request requires one approving reviewer. Changes to authentication or encryption require two independent approvals.

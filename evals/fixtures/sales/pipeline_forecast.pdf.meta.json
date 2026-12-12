@@ -1,0 +1,9 @@
+{
+  "title": "Confidential Pipeline Forecast",
+  "department": "Sales",
+  "sensitivity": "restricted",
+  "allowed_roles": [
+    "executive"
+  ],
+  "last_updated": "2026-12-10"
+}

@@ -1,0 +1,9 @@
+{
+  "title": "Litigation Hold Procedure",
+  "department": "Legal",
+  "sensitivity": "confidential",
+  "allowed_roles": [
+    "executive"
+  ],
+  "last_updated": "2026-12-10"
+}

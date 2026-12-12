@@ -1,0 +1,11 @@
+{
+  "title": "Sales Handbook",
+  "department": "Sales",
+  "sensitivity": "internal",
+  "allowed_roles": [
+    "employee",
+    "intern",
+    "executive"
+  ],
+  "last_updated": "2026-12-10"
+}

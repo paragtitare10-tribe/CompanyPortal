@@ -1,0 +1,1 @@
+Payroll ledger exports are encrypted at rest and retained for seven years. The Finance Controller approves payroll adjustments before each monthly run.

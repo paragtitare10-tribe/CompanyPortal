@@ -1,0 +1,12 @@
+{
+  "title": "Travel Policy",
+  "department": "Operations",
+  "sensitivity": "internal",
+  "allowed_roles": [
+    "employee",
+    "intern",
+    "finance",
+    "executive"
+  ],
+  "last_updated": "2026-12-10"
+}

@@ -1,0 +1,5 @@
+.venv/
+.rag_index/
+qa_traces.jsonl
+__pycache__/
+*.py[cod]

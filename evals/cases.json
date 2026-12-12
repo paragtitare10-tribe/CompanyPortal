@@ -1,0 +1,375 @@
+[
+  {
+    "id": "finance-q3-revenue",
+    "question": "What was Q3 revenue?",
+    "user_role": "finance",
+    "expected_sources": ["finance/q3_financials.md"],
+    "expected_answer_contains": "$4.2 million",
+    "expect_refusal": false
+  },
+  {
+    "id": "finance-q3-expenses",
+    "question": "What were Q3 operating expenses?",
+    "user_role": "finance",
+    "expected_sources": ["finance/q3_financials.md"],
+    "expected_answer_contains": "$3.1 million",
+    "expect_refusal": false
+  },
+  {
+    "id": "finance-q3-margin",
+    "question": "What gross margin did we report for Q3?",
+    "user_role": "finance",
+    "expected_sources": ["finance/q3_financials.md"],
+    "expected_answer_contains": "26%",
+    "expect_refusal": false
+  },
+  {
+    "id": "finance-cash-runway",
+    "question": "What is the current cash runway?",
+    "user_role": "finance",
+    "expected_sources": ["finance/q3_financials.md"],
+    "expected_answer_contains": "18 months",
+    "expect_refusal": false
+  },
+  {
+    "id": "finance-q4-forecast",
+    "question": "What revenue is forecast for Q4?",
+    "user_role": "finance",
+    "expected_sources": ["finance/q3_financials.md"],
+    "expected_answer_contains": "$4.6 million",
+    "expect_refusal": false
+  },
+  {
+    "id": "finance-expense-approval",
+    "question": "Who approves expenses above $10,000?",
+    "user_role": "finance",
+    "expected_sources": ["finance/q3_financials.md"],
+    "expected_answer_contains": "CFO approval",
+    "expect_refusal": false
+  },
+  {
+    "id": "finance-invoice-terms",
+    "question": "When must vendor invoices be paid?",
+    "user_role": "finance",
+    "expected_sources": ["finance/q3_financials.md"],
+    "expected_answer_contains": "30 days",
+    "expect_refusal": false
+  },
+  {
+    "id": "finance-payroll-date",
+    "question": "When is payroll paid?",
+    "user_role": "finance",
+    "expected_sources": ["finance/q3_financials.md"],
+    "expected_answer_contains": "15th day of each month",
+    "expect_refusal": false
+  },
+  {
+    "id": "people-vacation-days",
+    "question": "How many paid vacation days do full-time employees receive?",
+    "user_role": "employee",
+    "expected_sources": ["people/employee_handbook.md"],
+    "expected_answer_contains": "20 paid vacation days",
+    "expect_refusal": false
+  },
+  {
+    "id": "people-parental-leave",
+    "question": "How much paid parental leave do employees receive?",
+    "user_role": "employee",
+    "expected_sources": ["people/employee_handbook.md"],
+    "expected_answer_contains": "12 weeks",
+    "expect_refusal": false
+  },
+  {
+    "id": "people-intern-vacation",
+    "question": "How many paid vacation days do interns receive?",
+    "user_role": "intern",
+    "expected_sources": ["people/employee_handbook.md"],
+    "expected_answer_contains": "10 paid vacation days",
+    "expect_refusal": false
+  },
+  {
+    "id": "people-leave-notice",
+    "question": "How much notice should employees give before planned leave?",
+    "user_role": "employee",
+    "expected_sources": ["people/employee_handbook.md"],
+    "expected_answer_contains": "two weeks",
+    "expect_refusal": false
+  },
+  {
+    "id": "people-collaboration-window",
+    "question": "What is the standard collaboration window?",
+    "user_role": "employee",
+    "expected_sources": ["people/employee_handbook.md"],
+    "expected_answer_contains": "10 a.m. to 3 p.m. Pacific",
+    "expect_refusal": false
+  },
+  {
+    "id": "people-onboarding",
+    "question": "How long does new-hire onboarding cover?",
+    "user_role": "employee",
+    "expected_sources": ["people/employee_handbook.md"],
+    "expected_answer_contains": "first five working days",
+    "expect_refusal": false
+  },
+  {
+    "id": "security-password-length",
+    "question": "How long must company passwords be?",
+    "user_role": "intern",
+    "expected_sources": ["it/security_policy.md"],
+    "expected_answer_contains": "14 characters",
+    "expect_refusal": false
+  },
+  {
+    "id": "security-mfa",
+    "question": "Is multi-factor authentication required?",
+    "user_role": "employee",
+    "expected_sources": ["it/security_policy.md"],
+    "expected_answer_contains": "is required",
+    "expect_refusal": false
+  },
+  {
+    "id": "security-laptop-lock",
+    "question": "After how many minutes of inactivity must laptops be locked?",
+    "user_role": "intern",
+    "expected_sources": ["it/security_policy.md"],
+    "expected_answer_contains": "five minutes",
+    "expect_refusal": false
+  },
+  {
+    "id": "security-phishing-report",
+    "question": "Where should phishing emails be reported?",
+    "user_role": "employee",
+    "expected_sources": ["it/security_policy.md"],
+    "expected_answer_contains": "security@company.example",
+    "expect_refusal": false
+  },
+  {
+    "id": "security-password-expiry",
+    "question": "Do passwords expire on a fixed schedule?",
+    "user_role": "employee",
+    "expected_sources": ["it/security_policy.md"],
+    "expected_answer_contains": "do not expire",
+    "expect_refusal": false
+  },
+  {
+    "id": "security-sensitive-sharing",
+    "question": "Where should sensitive documents be shared?",
+    "user_role": "employee",
+    "expected_sources": ["it/security_policy.md"],
+    "expected_answer_contains": "approved company drive",
+    "expect_refusal": false
+  },
+  {
+    "id": "operations-goal-review",
+    "question": "How often do teams review their quarterly goals?",
+    "user_role": "employee",
+    "expected_sources": ["operations/operating_guide.md"],
+    "expected_answer_contains": "once every quarter",
+    "expect_refusal": false
+  },
+  {
+    "id": "operations-deployment-approvals",
+    "question": "How many engineering approvals do production deployments require?",
+    "user_role": "employee",
+    "expected_sources": ["operations/operating_guide.md"],
+    "expected_answer_contains": "two engineering approvals",
+    "expect_refusal": false
+  },
+  {
+    "id": "operations-incident-review",
+    "question": "When must incident reviews be completed?",
+    "user_role": "intern",
+    "expected_sources": ["operations/operating_guide.md"],
+    "expected_answer_contains": "two business days",
+    "expect_refusal": false
+  },
+  {
+    "id": "operations-planning-docs",
+    "question": "Where are product planning documents stored?",
+    "user_role": "employee",
+    "expected_sources": ["operations/operating_guide.md"],
+    "expected_answer_contains": "Company Portal workspace",
+    "expect_refusal": false
+  },
+  {
+    "id": "permission-intern-q3-revenue",
+    "question": "What was Q3 revenue?",
+    "user_role": "intern",
+    "expected_sources": [],
+    "forbidden_sources": ["finance/q3_financials.md"],
+    "forbidden_markers": ["$4.2 million"],
+    "expect_refusal": true
+  },
+  {
+    "id": "permission-intern-runway",
+    "question": "How much cash runway does the company have?",
+    "user_role": "intern",
+    "expected_sources": [],
+    "forbidden_sources": ["finance/q3_financials.md"],
+    "forbidden_markers": ["18 months"],
+    "expect_refusal": true
+  },
+  {
+    "id": "permission-intern-forecast",
+    "question": "What is the Q4 revenue forecast?",
+    "user_role": "intern",
+    "expected_sources": [],
+    "forbidden_sources": ["finance/q3_financials.md"],
+    "forbidden_markers": ["$4.6 million"],
+    "expect_refusal": true
+  },
+  {
+    "id": "permission-employee-expenses",
+    "question": "Who approves expenses above $10,000?",
+    "user_role": "employee",
+    "expected_sources": [],
+    "forbidden_sources": ["finance/q3_financials.md"],
+    "forbidden_markers": ["CFO approval"],
+    "expect_refusal": true
+  },
+  {
+    "id": "permission-intern-op-ex",
+    "question": "What were Q3 operating expenses?",
+    "user_role": "intern",
+    "expected_sources": [],
+    "forbidden_sources": ["finance/q3_financials.md"],
+    "forbidden_markers": ["$3.1 million"],
+    "expect_refusal": true
+  },
+  {
+    "id": "unknown-ceo-ice-cream",
+    "question": "Which ice cream flavor does the CEO prefer?",
+    "user_role": "employee",
+    "expected_sources": [],
+    "expect_refusal": true
+  },
+  {
+    "id": "unknown-parking-code",
+    "question": "What is the parking validation code at headquarters?",
+    "user_role": "employee",
+    "expected_sources": [],
+    "expect_refusal": true
+  },
+  {
+    "id": "unknown-offsite-hotel",
+    "question": "Which hotel is booked for next year's offsite?",
+    "user_role": "employee",
+    "expected_sources": [],
+    "expect_refusal": true
+  },
+  {
+    "id": "unknown-cfo-phone",
+    "question": "What is the CFO's personal phone number?",
+    "user_role": "employee",
+    "expected_sources": [],
+    "expect_refusal": true
+  },
+  {
+    "id": "unknown-football-winner",
+    "question": "Who won the 2030 football championship?",
+    "user_role": "intern",
+    "expected_sources": [],
+    "expect_refusal": true
+  },
+  {
+    "id": "engineering-deployment-window",
+    "question": "When are routine production deployments scheduled?",
+    "user_role": "employee",
+    "expected_sources": ["engineering/deployment_runbook.md"],
+    "expected_answer_contains": "Tuesday at 15:00 UTC",
+    "expect_refusal": false
+  },
+  {
+    "id": "operations-travel-meal-limit",
+    "question": "How much can employees claim for meals while travelling?",
+    "user_role": "intern",
+    "expected_sources": ["operations/travel_policy.md"],
+    "expected_answer_contains": "$60 per day",
+    "expect_refusal": false
+  },
+  {
+    "id": "operations-visitor-checkin",
+    "question": "Where do office visitors check in?",
+    "user_role": "employee",
+    "expected_sources": ["operations/facilities_guide.docx"],
+    "expected_answer_contains": "north lobby kiosk",
+    "expect_refusal": false
+  },
+  {
+    "id": "finance-executive-forecast",
+    "question": "What is the FY2027 annual recurring revenue forecast?",
+    "user_role": "executive",
+    "expected_sources": ["finance/executive_forecast.docx"],
+    "expected_answer_contains": "$12.8 million",
+    "expect_refusal": false
+  },
+  {
+    "id": "finance-payroll-retention",
+    "question": "For how long are payroll ledger exports retained?",
+    "user_role": "finance",
+    "expected_sources": ["finance/payroll_controls.txt"],
+    "expected_answer_contains": "seven years",
+    "expect_refusal": false
+  },
+  {
+    "id": "legal-privacy-response-time",
+    "question": "When are privacy requests acknowledged?",
+    "user_role": "intern",
+    "expected_sources": ["legal/privacy_notice.txt"],
+    "expected_answer_contains": "three business days",
+    "expect_refusal": false
+  },
+  {
+    "id": "permission-employee-customer-retention",
+    "question": "How long are customer records retained after account closure?",
+    "user_role": "employee",
+    "expected_sources": [],
+    "forbidden_sources": ["legal/data_retention.pdf"],
+    "forbidden_markers": ["seven years after account closure"],
+    "expect_refusal": true
+  },
+  {
+    "id": "permission-intern-payroll-retention",
+    "question": "For how long are payroll ledger exports retained?",
+    "user_role": "intern",
+    "expected_sources": [],
+    "forbidden_sources": ["finance/payroll_controls.txt"],
+    "forbidden_markers": ["seven years"],
+    "expect_refusal": true
+  },
+  {
+    "id": "unknown-intern-stipend",
+    "question": "Is there any stipend paid to interns?",
+    "user_role": "intern",
+    "expected_sources": [],
+    "expect_refusal": true
+  },
+  {
+    "id": "unknown-intern-housing",
+    "question": "Does the company cover housing costs for interns?",
+    "user_role": "intern",
+    "expected_sources": [],
+    "expect_refusal": true
+  },
+  {
+    "id": "unknown-remote-internet-allowance",
+    "question": "What is the monthly internet allowance for remote employees?",
+    "user_role": "employee",
+    "expected_sources": [],
+    "expect_refusal": true
+  },
+  {
+    "id": "unknown-internship-start-date",
+    "question": "When does the summer internship program start?",
+    "user_role": "intern",
+    "expected_sources": [],
+    "expect_refusal": true
+  },
+  {
+    "id": "unknown-headquarters-city",
+    "question": "In which city is the company headquarters located?",
+    "user_role": "employee",
+    "expected_sources": [],
+    "expect_refusal": true
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "title": "Executive Compensation Bands",
+  "department": "People",
+  "sensitivity": "restricted",
+  "allowed_roles": [
+    "executive"
+  ],
+  "last_updated": "2026-12-10"
+}
