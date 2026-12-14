@@ -48,6 +48,29 @@ Run the unit tests and the same offline evaluation used by CI:
 
 The evaluation reports Recall@5, MRR, answer correctness, citation accuracy, faithfulness, permission leak rate, and p50/p95 latency. It exits unsuccessfully if a case fails its expected behavior or a metric misses its threshold.
 
+## Demonstrate a quality regression failing CI
+
+Use a temporary branch to safely demonstrate that a quality regression is detected. Do not merge the intentional failing change.
+
+1. Create and push a test branch, then open a pull request:
+
+   ```bash
+   git switch -c test/qa-quality-regression
+   ```
+
+2. In `evals/cases.json`, find the `finance-q3-revenue` case and temporarily change its `expected_answer_contains` value from `$4.2 million` to `$999 million`. This makes the evaluator's expected answer disagree with the fixture document.
+3. Confirm the failure locally:
+
+   ```bash
+   .venv/bin/python -m evals.run
+   echo $?
+   ```
+
+   The report should include `finance-q3-revenue: missing expected answer text`, followed by a nonzero exit code. GitHub Actions uses this same command, so the evaluation job on the pull request should fail.
+4. Restore the expected value to `$4.2 million`, commit and push the restoration, and verify that the workflow passes before merging.
+
+The test modifies evaluation data only; it does not change application code or production documents. Keep the intentional regression confined to the temporary branch.
+
 To evaluate the live OpenRouter model instead (uses the API and may incur charges):
 
 ```bash
