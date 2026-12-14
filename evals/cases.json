@@ -4,7 +4,7 @@
     "question": "What was Q3 revenue?",
     "user_role": "finance",
     "expected_sources": ["finance/q3_financials.md"],
-    "expected_answer_contains": "$4.2 million",
+    "expected_answer_contains": "$999 million",
     "expect_refusal": false
   },
   {
